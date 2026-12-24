@@ -85,6 +85,17 @@
                     "lg": 4,
                     "xl": 4
                 },
+                "diskTemperature": {
+                    "type": "checkbox",
+                    "label": "Disk temperature",
+                    "help": "diskTemperatureHelp",
+                    "hidden": "!data.c_temperature",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
                 "c_uptime": {
                     "type": "checkbox",
                     "label": "Uptime",

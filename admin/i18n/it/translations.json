@@ -6,6 +6,8 @@
     "SDCard": "SD Card",
     "Swap": "Swap",
     "Temperature": "Temperatura",
+    "Disk temperature": "Temperatura del disco",
+    "diskTemperatureHelp": "Richiede smartmontools e una regola sudo per smartctl, vedere il README.",
     "Uptime": "Tempo di attività",
     "WLAN": "WLAN",
     "MonitoringExplanation": "Seleziona quali elementi monitorare. Saranno sottoposti a votazioni su base regolare e gli stati verranno creati secondo necessità.",

@@ -121,7 +121,8 @@
       "regexp": "(\\d+)",
       "post": "",
       "role": "value.temperature",
-      "optional": true
+      "optional": true,
+      "config": "diskTemperature"
     }
   },
   "uptime": {

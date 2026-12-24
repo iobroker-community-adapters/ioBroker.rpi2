@@ -32,6 +32,7 @@ const parsers = require('./lib/parsers.json');
 const { buttonEvents, GpioControl } = require('./lib/gpioControl');
 const { convertConfig } = require('./lib/configConverter');
 const { DhtControl, temperatureStateName, humidityStateName, dewPointStateName } = require('./lib/dhtControl');
+const { ThrottleMonitor } = require('./lib/throttleMonitor');
 
 const errorsLogged = {};
 const intervalTimers = [];
@@ -77,6 +78,7 @@ class Rpi2 extends utils.Adapter {
         }
         this.log.debug('received all objects');
         this.gpioControl = new GpioControl(this, this.log);
+        this.throttleMonitor = new ThrottleMonitor(this);
         await this.subscribeStatesAsync('*');
         await main(this);
         await this.initPorts();
@@ -591,5 +593,9 @@ async function parser(adapter) {
                 }
             }
         }
+    }
+
+    if (config.c_raspberry === true) {
+        await adapter.throttleMonitor.check();
     }
 }

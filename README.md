@@ -164,7 +164,7 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 ### **WORK IN PROGRESS**
 
 - (ThomasPohl) **NEW**: Under-voltage and a throttled CPU are detected (states below `raspberry` and a warning in the log).
-- (ThomasPohl) Added tooltips to the monitoring options in the instance settings.
+- (ThomasPohl) Added help texts to the monitoring options in the instance settings.
 - (Garfonso) Dependencies have been updated.
 
 ### 5.0.0 (2026-11-11)

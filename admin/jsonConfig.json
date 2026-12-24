@@ -22,7 +22,7 @@
                 "c_cpu": {
                     "type": "checkbox",
                     "label": "CPU",
-                    "tooltip": "cpuTooltip",
+                    "help": "cpuHelp",
                     "newLine": true,
                     "xs": 12,
                     "sm": 12,
@@ -33,7 +33,7 @@
                 "c_raspberry": {
                     "type": "checkbox",
                     "label": "Raspberry",
-                    "tooltip": "raspberryTooltip",
+                    "help": "raspberryHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,
@@ -43,7 +43,7 @@
                 "c_memory": {
                     "type": "checkbox",
                     "label": "Memory",
-                    "tooltip": "memoryTooltip",
+                    "help": "memoryHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,
@@ -53,7 +53,7 @@
                 "c_network": {
                     "type": "checkbox",
                     "label": "Network",
-                    "tooltip": "networkTooltip",
+                    "help": "networkHelp",
                     "newLine": true,
                     "xs": 12,
                     "sm": 12,
@@ -64,7 +64,7 @@
                 "c_sdcard": {
                     "type": "checkbox",
                     "label": "SDCard",
-                    "tooltip": "sdcardTooltip",
+                    "help": "sdcardHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,
@@ -74,7 +74,7 @@
                 "c_swap": {
                     "type": "checkbox",
                     "label": "Swap",
-                    "tooltip": "swapTooltip",
+                    "help": "swapHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,
@@ -84,7 +84,7 @@
                 "c_temperature": {
                     "type": "checkbox",
                     "label": "Temperature",
-                    "tooltip": "temperatureTooltip",
+                    "help": "temperatureHelp",
                     "newLine": true,
                     "xs": 12,
                     "sm": 12,
@@ -95,7 +95,7 @@
                 "c_uptime": {
                     "type": "checkbox",
                     "label": "Uptime",
-                    "tooltip": "uptimeTooltip",
+                    "help": "uptimeHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,
@@ -105,7 +105,7 @@
                 "c_wlan": {
                     "type": "checkbox",
                     "label": "WLAN",
-                    "tooltip": "wlanTooltip",
+                    "help": "wlanHelp",
                     "xs": 12,
                     "sm": 12,
                     "md": 6,

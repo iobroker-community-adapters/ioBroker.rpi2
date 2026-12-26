@@ -16,7 +16,7 @@
     "networkHelp": "Bytes received and sent over the wired network (Ethernet)",
     "sdcardHelp": "Size and used space of the root and boot partitions",
     "swapHelp": "Total and used swap space",
-    "temperatureHelp": "Temperature of the processor (SoC), fan speed and disk temperature. The disk temperature requires smartmontools, see README.",
+    "temperatureHelp": "Temperature of the processor (SoC) and fan speed. The disk temperature can be enabled separately with the option *Disk temperature*.",
     "uptimeHelp": "Time since the last boot in seconds",
     "wlanHelp": "Bytes received and sent over Wi-Fi",
     "MonitoringExplanation": "Select which elements to monitor. They will be polled on a regular basis and states will be created as needed.",

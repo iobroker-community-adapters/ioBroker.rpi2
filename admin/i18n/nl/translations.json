@@ -16,7 +16,7 @@
     "networkHelp": "Ontvangen en verzonden bytes via het bekabelde netwerk (ethernet)",
     "sdcardHelp": "Grootte en gebruikte ruimte van de root- en bootpartitie",
     "swapHelp": "Totale en gebruikte swapruimte",
-    "temperatureHelp": "Temperatuur van de processor (SoC), ventilatorsnelheid en schijftemperatuur. Voor de schijftemperatuur is smartmontools vereist, zie README.",
+    "temperatureHelp": "Temperatuur van de processor (SoC) en ventilatorsnelheid. De schijftemperatuur wordt apart ingeschakeld met de optie *Schijftemperatuur*.",
     "uptimeHelp": "Tijd sinds de laatste systeemstart in seconden",
     "wlanHelp": "Ontvangen en verzonden bytes via wifi",
     "MonitoringExplanation": "Selecteer welke elementen u wilt monitoren. Zij zullen op regelmatige basis worden ondervraagd en indien nodig zullen er staten worden opgericht.",

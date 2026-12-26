@@ -320,6 +320,7 @@
     "c_temperature": true,
     "c_uptime": true,
     "c_wlan": true,
+    "diskTemperature": false,
     "interval": 60000,
     "gpioSettings": []
   },

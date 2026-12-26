@@ -398,6 +398,10 @@ async function parser(adapter) {
             for (const i of Object.keys(o)) {
                 adapter.log.debug(`    PARSING: ${i}`);
                 const object = o[i];
+                if (object.config && config[object.config] !== true) {
+                    // has its own option, which is not enabled -> do not run the command
+                    continue;
+                }
                 const command = object.command;
                 let regexp;
                 if (object.multiline !== undefined) {
@@ -476,6 +480,15 @@ async function parser(adapter) {
             const o = parsers[c];
             for (const i of Object.keys(o)) {
                 const object = o[i];
+                if (object.config && config[object.config] !== true) {
+                    const disabledId = `${adapter.namespace}.${c}.${i}`;
+                    if (objects[disabledId]) {
+                        //if object exists, delete it.
+                        await adapter.delObjectAsync(disabledId);
+                        delete objects[disabledId];
+                    }
+                    continue;
+                }
                 const post = object.post;
 
                 adapter.log.debug(`---> POST:   ${post} for ${i} in ${o}`);

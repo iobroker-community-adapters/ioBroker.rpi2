@@ -6,6 +6,8 @@
     "SDCard": "SD Card",
     "Swap": "Swap",
     "Temperature": "温度",
+    "Disk temperature": "磁盘温度",
+    "diskTemperatureHelp": "需要 smartmontools 以及用于 smartctl 的 sudo 规则，请参阅 README。",
     "Uptime": "Uptime",
     "WLAN": "WLAN",
     "MonitoringExplanation": "选择要监视的元素。他们将定期接受民意调查，并根据需要创建州。",

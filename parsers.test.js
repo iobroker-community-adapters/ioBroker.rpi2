@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const parsers = require('./lib/parsers.json');
+const ioPackage = require('./io-package.json');
 
 describe('parser definitions', () => {
     it('should define temperature fan activity parser', () => {
@@ -31,6 +32,13 @@ describe('parser definitions', () => {
         const match = fanRegexp.exec('0\n');
         expect(match).to.exist;
         expect(match?.[1]).to.equal('0');
+    });
+
+    it('should read the disk temperature only with its own option, which is off by default', () => {
+        expect(parsers.temperature.disk_temp.config).to.equal('diskTemperature');
+        expect(ioPackage.native).to.have.property('diskTemperature', false);
+        expect(parsers.temperature.soc_temp).to.not.have.property('config');
+        expect(parsers.temperature.fan_activity).to.not.have.property('config');
     });
 });
 

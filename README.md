@@ -54,7 +54,8 @@ sudo apt install -y pkg-config
 `libgpiod-dev` (version 2.2 or newer) is always required, the installation checks for it (with `pkg-config` if installed).
 
 ### Disk temperature
-You can read NVMe and SATA/USB drive temperatures (`temperature.disk_temp`, enable *Temperature* in the instance settings).
+You can read NVMe and SATA/USB drive temperatures (`temperature.disk_temp`). Enable *Temperature* and additionally *Disk temperature* in the instance settings.
+*Disk temperature* is off by default; `smartctl` is not called unless it is enabled.
 The adapter reports the first drive that has a temperature, checking `/dev/nvme0` to `/dev/nvme9` first, then `/dev/sda` to `/dev/sdz`.
 To do this, you need to install the `smartmontools` package and allow the `iobroker` user to run `smartctl` as root:
 
@@ -159,6 +160,7 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 ### **WORK IN PROGRESS**
 
 - (Garfonso) Dependencies have been updated.
+* (GermanBluefox) The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, you must enable it after the update (#479)
 
 ### 5.0.0 (2026-11-11)
 - (Garfonso/Claude) **BREAKING**: *Pull Up* and *Pull Down* switch on the internal pull resistors of inputs (#31). Before, *Pull Up* only inverted the value; it still does. If you used *Pull Up* just to invert an input that is switched to 3.3 V, the input now stays high: untick *Pull Up* and tick *Invert* instead. Also check inputs with *Pull Up* and an external pull-down resistor.

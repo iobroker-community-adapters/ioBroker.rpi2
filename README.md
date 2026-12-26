@@ -78,6 +78,11 @@ The rule allows only reading the values of these drives, not changing any drive 
 Some USB-SATA adapters do not pass the SMART data through. To check, run `sudo -u iobroker sudo -n smartctl -A /dev/sda`
 and look for `Temperature_Celsius` or `Temperature:` in the output.
 
+### Under-voltage and throttling
+If *Raspberry* is enabled in the instance settings, the adapter reads `vcgencmd get_throttled` and logs a warning (once per adapter start) on under-voltage or a throttled CPU.
+The states `under_voltage`, `frequency_capped`, `throttled` and `soft_temp_limit` below `rpi2.0.raspberry` show the current status, `..._occurred` whether it happened since the last boot.
+If `vcgencmd` fails, add the user to the `video` group: `sudo usermod -aG video iobroker`, then restart ioBroker.
+
 ## GPIOs
 You can read and control GPIOs too.
 All what you need to do is to configure in the settings the GPIOs options (additional tab).
@@ -159,6 +164,8 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 -->
 ### **WORK IN PROGRESS**
 
+- (ThomasPohl) **NEW**: Under-voltage and a throttled CPU are detected (states below `raspberry` and a warning in the log).
+- (ThomasPohl) Added help texts to the monitoring options in the instance settings.
 - (Garfonso) Dependencies have been updated.
 * (GermanBluefox) The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, you must enable it after the update (#479)
 

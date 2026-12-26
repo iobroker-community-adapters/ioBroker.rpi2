@@ -16,7 +16,7 @@
     "networkHelp": "Bytes recibidos y enviados por la red cableada (Ethernet)",
     "sdcardHelp": "Tamaño y espacio utilizado de las particiones root y boot",
     "swapHelp": "Espacio de intercambio (swap) total y utilizado",
-    "temperatureHelp": "Temperatura del procesador (SoC), velocidad del ventilador y temperatura del disco. La temperatura del disco requiere smartmontools, consulte el README.",
+    "temperatureHelp": "Temperatura del procesador (SoC) y velocidad del ventilador. La temperatura del disco se activa por separado con la opción *Temperatura del disco*.",
     "uptimeHelp": "Tiempo desde el último arranque en segundos",
     "wlanHelp": "Bytes recibidos y enviados por wifi",
     "MonitoringExplanation": "Seleccione qué elementos monitorear. Serán encuestados periódicamente y se crearán estados según sea necesario.",

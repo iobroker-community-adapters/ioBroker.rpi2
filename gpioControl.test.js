@@ -92,17 +92,19 @@ function createControl(refuse = () => false) {
     };
     /** @type {object[]} */
     const requests = [];
+    // the watched line; tests set its level
+    const line = { value: false, on: () => {} };
     const Default = {
         watch: (gpio, edge, options) => {
             requests.push(options);
             if (refuse(options)) {
                 throw new Error('Operation not supported');
             }
-            return { value: false, on: () => {} };
+            return line;
         },
     };
     const control = new GpioControl(/** @type {any} */ (adapter), /** @type {any} */ (log));
-    return { control, logs, states, requests, opengpio: { Default, Edge, Bias } };
+    return { control, logs, states, requests, line, opengpio: { Default, Edge, Bias } };
 }
 
 describe('claiming inputs', () => {
@@ -159,15 +161,40 @@ describe('input changes', () => {
     });
 
     it('reports changes right away if the kernel debounces', async () => {
-        const { control, states, opengpio } = createControl();
+        const { control, states, line, opengpio } = createControl();
         control.claimInput(opengpio, 0, { gpio: 17, configuration: 'in', debounceOrPoll: 50 });
         control.gpioSettings[17] = { gpio: 17, configuration: 'in' };
+        line.value = true;
+        await control.onInputChange(17, true);
+        expect(states).to.deep.equal([{ id: 'gpio.17.state', value: true }]);
+    });
+
+    it('sets the state from the level of the line, not from the edge', async () => {
+        const { control, states, logs, line, opengpio } = createControl();
+        control.claimInput(opengpio, 0, { gpio: 17, configuration: 'in' });
+        control.gpioSettings[17] = { gpio: 17, configuration: 'in' };
+        // the falling edge got lost: the next event is another rising edge, but the line is low
+        line.value = false;
+        await control.onInputChange(17, true);
+        expect(states).to.deep.equal([{ id: 'gpio.17.state', value: false }]);
+        expect(logs.debug.join('\n')).to.contain('GPIO 17 reads false, although the edge event reported true.');
+    });
+
+    it('uses the edge if the line cannot be read', async () => {
+        const { control, states, line, opengpio } = createControl();
+        control.claimInput(opengpio, 0, { gpio: 17, configuration: 'in' });
+        control.gpioSettings[17] = { gpio: 17, configuration: 'in' };
+        Object.defineProperty(line, 'value', {
+            get: () => {
+                throw new Error('watch has been stopped');
+            },
+        });
         await control.onInputChange(17, true);
         expect(states).to.deep.equal([{ id: 'gpio.17.state', value: true }]);
     });
 
     it('reports only the stable level if the adapter debounces', async () => {
-        const { control, states, opengpio } = createControl(options => !!options.debounce);
+        const { control, states, line, opengpio } = createControl(options => !!options.debounce);
         control.claimInput(opengpio, 0, { gpio: 17, configuration: 'in', pullUp: true, debounceOrPoll: 50 });
         control.gpioSettings[17] = { gpio: 17, configuration: 'in', pullUp: true };
         // a bouncing switch closing: low, high, low within a few ms
@@ -176,6 +203,7 @@ describe('input changes', () => {
         await control.onInputChange(17, true);
         await clock.tickAsync(3);
         await control.onInputChange(17, false);
+        line.value = false;
         expect(states).to.be.empty;
         await clock.tickAsync(50);
         // pull-up: low level means the switch is closed

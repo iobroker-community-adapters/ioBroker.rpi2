@@ -16,7 +16,7 @@
     "networkHelp": "Empfangene und gesendete Bytes im kabelgebundenen Netzwerk (Ethernet)",
     "sdcardHelp": "Größe und belegter Speicherplatz der Root- und Boot-Partition",
     "swapHelp": "Gesamter und belegter Auslagerungsspeicher (Swap)",
-    "temperatureHelp": "Temperatur des Prozessors (SoC), Lüfterdrehzahl und Laufwerkstemperatur. Die Laufwerkstemperatur benötigt smartmontools, siehe README.",
+    "temperatureHelp": "Temperatur des Prozessors (SoC) und Lüfterdrehzahl. Die Laufwerkstemperatur lässt sich separat mit der Option *Festplattentemperatur* einschalten.",
     "uptimeHelp": "Zeit seit dem letzten Systemstart in Sekunden",
     "wlanHelp": "Empfangene und gesendete Bytes im WLAN",
     "MonitoringExplanation": "Wählen Sie aus, welche Elemente überwacht werden sollen. Sie werden regelmäßig befragt und bei Bedarf werden Zustände erstellt.",

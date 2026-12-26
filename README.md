@@ -164,10 +164,11 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 -->
 ### **WORK IN PROGRESS**
 
+- (GermanBluefox) **BREAKING**: The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, enable the option after the update, otherwise the state is deleted (#479).
 - (ThomasPohl) **NEW**: Under-voltage and a throttled CPU are detected (states below `raspberry` and a warning in the log).
+- (Garfonso/Claude) **FIXED**: An input state is set from the level the GPIO has when a change is reported, not from the direction of the change. If a change is lost, the state is corrected with the next one instead of staying wrong.
 - (ThomasPohl) Added help texts to the monitoring options in the instance settings.
 - (Garfonso) Dependencies have been updated.
-* (GermanBluefox) The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, you must enable it after the update (#479)
 
 ### 5.0.0 (2026-11-11)
 - (Garfonso/Claude) **BREAKING**: *Pull Up* and *Pull Down* switch on the internal pull resistors of inputs (#31). Before, *Pull Up* only inverted the value; it still does. If you used *Pull Up* just to invert an input that is switched to 3.3 V, the input now stays high: untick *Pull Up* and tick *Invert* instead. Also check inputs with *Pull Up* and an external pull-down resistor.

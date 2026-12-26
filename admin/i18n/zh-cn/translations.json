@@ -16,7 +16,7 @@
     "networkHelp": "有线网络（以太网）接收和发送的字节数",
     "sdcardHelp": "根分区和启动分区的大小及已用空间",
     "swapHelp": "交换空间总量和已用量",
-    "temperatureHelp": "处理器 (SoC) 温度、风扇转速和磁盘温度。磁盘温度需要 smartmontools，请参阅 README。",
+    "temperatureHelp": "处理器 (SoC) 温度和风扇转速。磁盘温度需通过选项 *磁盘温度* 单独启用。",
     "uptimeHelp": "自上次启动以来的时间（秒）",
     "wlanHelp": "通过 Wi-Fi 接收和发送的字节数",
     "MonitoringExplanation": "选择要监视的元素。他们将定期接受民意调查，并根据需要创建州。",

@@ -162,7 +162,7 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 	PLACEHOLDER for the next version:
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 5.1.0 (2026-12-26)
 
 - (GermanBluefox) **BREAKING**: The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, enable the option after the update, otherwise the state is deleted (#479).
 - (ThomasPohl) **NEW**: Under-voltage and a throttled CPU are detected (states below `raspberry` and a warning in the log).
@@ -205,10 +205,6 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 ### 3.0.1 (2025-11-28)
 * (@klein0r) Updated logo, workflows and documentation
 * (@klein0r) admin 7.6.17 and js-controller 6.0.11 (or later) are required
-
-### 3.0.0 (2025-11-28)
-* (@klein0r) NodeJS 20.x (or newer) is required
-* (@klein0r) Updated opengpio to v2 (works on Debian trixie)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "rpi2",
-    "version": "5.0.0",
+    "version": "5.1.0",
     "news": {
       "5.1.0": {
         "en": "**BREAKING**: The disk temperature has its own option 'Disk temperature', which is off by default. If you use `temperature.disk_temp`, enable the option after the update, otherwise the state is deleted (#479).\n**NEW**: Under-voltage and a throttled CPU are detected (states below `raspberry` and a warning in the log).\n**FIXED**: An input state is set from the level the GPIO has when a change is reported, not from the direction of the change. If a change is lost, the state is corrected with the next one instead of staying wrong.\nAdded help texts to the monitoring options in the instance settings.\nDependencies have been updated.",

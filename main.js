@@ -28,6 +28,12 @@ if (!process.env.UV_THREADPOOL_SIZE) {
 // The adapter-core module gives you access to the core ioBroker functions
 // you need to create an adapter
 const utils = require('@iobroker/adapter-core');
+
+/**
+ * A row of the GPIO table, with the flags syncPort() derives from its configuration.
+ *
+ * @typedef {ioBroker.AdapterConfig['gpioSettings'][number] & {isGpio?: boolean, isButton?: boolean, isTempHum?: boolean, isInput?: boolean}} PortData
+ */
 const parsers = require('./lib/parsers.json');
 const { buttonEvents, GpioControl } = require('./lib/gpioControl');
 const { convertConfig } = require('./lib/configConverter');
@@ -151,7 +157,7 @@ class Rpi2 extends utils.Adapter {
     /**
      * Create ioBroker Objects for gpio port.
      *
-     * @param data {object} from config.
+     * @param data {PortData} from config.
      * @returns {Promise<void>}
      */
     async syncPort(data) {
@@ -198,7 +204,7 @@ class Rpi2 extends utils.Adapter {
     /**
      * Create/Delect Object for GPIO button
      *
-     * @param data {object} from config
+     * @param data {PortData} from config
      * @returns {Promise<void>}
      */
     async syncPortButton(data) {
@@ -231,7 +237,7 @@ class Rpi2 extends utils.Adapter {
     /**
      * Create/Delete ioBroker Objects for gpio temperature, humidity and dew point.
      *
-     * @param data {object} from config
+     * @param data {PortData} from config
      * @returns {Promise<void>}
      */
     async syncPortTempHum(data) {
@@ -286,7 +292,7 @@ class Rpi2 extends utils.Adapter {
     /**
      * Create ioBroker Objects for a gpio button.
      *
-     * @param data {object} from config
+     * @param data {PortData} from config
      * @returns {Promise<void>}
      */
     async syncPortDirection(data) {
@@ -303,7 +309,7 @@ class Rpi2 extends utils.Adapter {
             native: {},
             type: 'state',
         });
-        await this.setState(stateName, data.isInput, true);
+        await this.setState(stateName, !!data.isInput, true);
     }
 
     onStateChange(id, state) {

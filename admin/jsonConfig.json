@@ -247,6 +247,10 @@
                                     "label": "roleSensor"
                                 },
                                 {
+                                    "value": "sensor.contact",
+                                    "label": "roleContact"
+                                },
+                                {
                                     "value": "sensor.door",
                                     "label": "roleDoor"
                                 },
@@ -259,12 +263,52 @@
                                     "label": "roleMotion"
                                 },
                                 {
+                                    "value": "sensor.presence",
+                                    "label": "rolePresence"
+                                },
+                                {
+                                    "value": "sensor.alarm",
+                                    "label": "roleAlarm"
+                                },
+                                {
                                     "value": "sensor.alarm.flood",
                                     "label": "roleFlood"
                                 },
                                 {
                                     "value": "sensor.alarm.fire",
                                     "label": "roleFire"
+                                },
+                                {
+                                    "value": "sensor.alarm.co",
+                                    "label": "roleCo"
+                                },
+                                {
+                                    "value": "sensor.alarm.secure",
+                                    "label": "roleSecure"
+                                },
+                                {
+                                    "value": "sensor.alarm.power",
+                                    "label": "rolePower"
+                                },
+                                {
+                                    "value": "sensor.light",
+                                    "label": "roleLight"
+                                },
+                                {
+                                    "value": "sensor.lock",
+                                    "label": "roleLock"
+                                },
+                                {
+                                    "value": "sensor.rain",
+                                    "label": "roleRain"
+                                },
+                                {
+                                    "value": "sensor.noise",
+                                    "label": "roleNoise"
+                                },
+                                {
+                                    "value": "sensor.switch",
+                                    "label": "roleSwitch"
                                 }
                             ]
                         },

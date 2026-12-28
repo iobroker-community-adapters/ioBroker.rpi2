@@ -235,6 +235,40 @@
                             "default": false
                         },
                         {
+                            "type": "select",
+                            "attr": "role",
+                            "title": "Role",
+                            "tooltip": "roleTooltip",
+                            "hidden": "data.configuration !== 'in'",
+                            "default": "sensor",
+                            "options": [
+                                {
+                                    "value": "sensor",
+                                    "label": "roleSensor"
+                                },
+                                {
+                                    "value": "sensor.door",
+                                    "label": "roleDoor"
+                                },
+                                {
+                                    "value": "sensor.window",
+                                    "label": "roleWindow"
+                                },
+                                {
+                                    "value": "sensor.motion",
+                                    "label": "roleMotion"
+                                },
+                                {
+                                    "value": "sensor.alarm.flood",
+                                    "label": "roleFlood"
+                                },
+                                {
+                                    "value": "sensor.alarm.fire",
+                                    "label": "roleFire"
+                                }
+                            ]
+                        },
+                        {
                             "type": "text",
                             "attr": "label",
                             "title": "Label",

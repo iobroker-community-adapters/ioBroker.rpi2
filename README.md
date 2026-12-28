@@ -128,6 +128,7 @@ For instance PI2:
 - **Pull Up** / **Pull Down** switch on the internal pull resistor of the input. With *Pull Up*, the input is active low: connect a switch between the GPIO and GND, and the state is `true` while the switch is closed. With *Pull Down*, connect the switch to 3.3 V instead; the state is `true` while it is closed.
   Without either, the pull resistor is left as it is - the default of the Raspberry Pi (pull-up for GPIO 0-8, pull-down for all others) or what you set in `config.txt`, e.g. `gpio=17=pu`.
 - **Debounce / Poll (ms)**: a change is only reported once the input has been stable for this time, e.g. 20-50 ms for switches and buttons. The kernel does this; if your system does not support it, the adapter does it itself and logs a message.
+- **Role**: what is connected to the input - a generic sensor, a door or window contact, a motion detector, a water leak sensor or a smoke/fire detector. It becomes the role of `gpio.N.state`, so that smart home apps and visualizations (e.g. Alexa, Matter, Material UI) show the input as such a device. A door or window contact has to report `true` while it is open; use *Invert* if it is the other way round.
 
 ## DHTxx/AM23xx Sensors
 You can read from DHT11, DHT21 (AM2301), DHT22 and AM2302 temperature/humidity sensors.
@@ -162,6 +163,12 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 	PLACEHOLDER for the next version:
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Garfonso/Claude) **NEW**: The role of an input can be selected in the GPIO table: generic sensor, door or window contact, motion detector, water leak sensor or smoke/fire detector. Smart home apps and visualizations then show the input as such a device.
+- (Garfonso/Claude) **CHANGED**: Inputs have the role `sensor` instead of `indicator`, if no other role is selected.
+- (Garfonso/Claude) **ENHANCED**: The states have units (°C, %, MB, MHz, V, rpm, B, s).
+
 ### 5.1.0 (2026-12-26)
 
 - (GermanBluefox) **BREAKING**: The disk temperature has its own option *Disk temperature*, which is off by default. If you use `temperature.disk_temp`, enable the option after the update, otherwise the state is deleted (#479).

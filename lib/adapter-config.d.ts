@@ -13,6 +13,7 @@ interface GpioSetting {
     pullUp?: boolean;
     pullDown?: boolean;
     invert?: boolean;
+    role?: string;
     label?: string;
 }
 

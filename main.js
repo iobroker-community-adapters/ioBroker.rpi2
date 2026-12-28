@@ -39,6 +39,7 @@ const { buttonEvents, GpioControl } = require('./lib/gpioControl');
 const { convertConfig } = require('./lib/configConverter');
 const { DhtControl, temperatureStateName, humidityStateName, dewPointStateName } = require('./lib/dhtControl');
 const { ThrottleMonitor } = require('./lib/throttleMonitor');
+const { inputRole } = require('./lib/inputRole');
 
 const errorsLogged = {};
 const intervalTimers = [];
@@ -186,7 +187,7 @@ class Rpi2 extends utils.Adapter {
                 common: {
                     name: `GPIO ${data.gpio}`,
                     type: 'boolean',
-                    role: data.isInput ? 'indicator' : 'switch',
+                    role: data.isInput ? inputRole(data.role) : 'switch',
                     read: data.isInput,
                     write: !data.isInput,
                 },
@@ -247,6 +248,7 @@ class Rpi2 extends utils.Adapter {
                     name: `GPIO ${data.gpio} temperature`,
                     type: 'number',
                     role: 'value.temperature',
+                    unit: '°C',
                     read: true,
                     write: false,
                 },
@@ -262,6 +264,7 @@ class Rpi2 extends utils.Adapter {
                     name: `GPIO ${data.gpio} humidity`,
                     type: 'number',
                     role: 'value.humidity',
+                    unit: '%',
                     read: true,
                     write: false,
                 },
@@ -302,7 +305,7 @@ class Rpi2 extends utils.Adapter {
             common: {
                 name: `GPIO ${data.gpio} direction`,
                 type: 'boolean',
-                role: 'state',
+                role: 'indicator',
                 read: true,
                 write: false,
             },
@@ -530,6 +533,7 @@ async function parser(adapter) {
                                     write: false,
                                     state: 'state',
                                     role: object.role || 'value',
+                                    ...(object.unit ? { unit: object.unit } : {}),
                                     type: 'number',
                                 },
                                 type: 'state',
@@ -573,6 +577,7 @@ async function parser(adapter) {
                                     write: false,
                                     state: 'state',
                                     role: object.role || 'value',
+                                    ...(object.unit ? { unit: object.unit } : {}),
                                     type: ['number', 'boolean', 'string'].includes(typeof value)
                                         ? typeof value
                                         : 'mixed',

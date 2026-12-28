@@ -9,6 +9,19 @@ const parsers = require('./lib/parsers.json');
 const ioPackage = require('./io-package.json');
 
 describe('parser definitions', () => {
+    it('should define a unit for every value that has one', () => {
+        const withoutUnit = ['load1,load5,load15', 'scaling_governor'];
+        for (const group of Object.values(parsers)) {
+            for (const [name, parser] of Object.entries(group)) {
+                if (!withoutUnit.includes(name)) {
+                    expect(parser, name).to.have.property('unit').that.is.a('string').and.not.empty;
+                }
+            }
+        }
+        expect(parsers.temperature.soc_temp.unit).to.equal('°C');
+        expect(parsers.memory.memory_total.unit).to.equal('MB');
+    });
+
     it('should define temperature fan activity parser', () => {
         expect(parsers.temperature).to.have.property('fan_activity');
         expect(parsers.temperature.fan_activity).to.deep.equal({
@@ -17,6 +30,7 @@ describe('parser definitions', () => {
             regexp: '(\\d+)',
             post: '',
             role: 'value.speed',
+            unit: 'rpm',
         });
     });
 

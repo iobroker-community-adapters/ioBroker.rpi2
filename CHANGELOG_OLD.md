@@ -1,4 +1,8 @@
 # Older Changes
+## 3.0.1 (2025-11-28)
+* (@klein0r) Updated logo, workflows and documentation
+* (@klein0r) admin 7.6.17 and js-controller 6.0.11 (or later) are required
+
 ## 3.0.0 (2025-11-28)
 * (@klein0r) NodeJS 20.x (or newer) is required
 * (@klein0r) Updated opengpio to v2 (works on Debian trixie)

@@ -163,7 +163,7 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 	PLACEHOLDER for the next version:
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 5.2.0 (2026-12-31)
 
 - (Garfonso/Claude) **NEW**: The role of an input can be selected in the GPIO table, e.g. door or window contact, motion or presence detector, water leak sensor or smoke/fire detector. Smart home apps and visualizations can then show the input as such a device.
 - (Garfonso/Claude) **CHANGED**: Inputs have the role `sensor` instead of `indicator`, if no other role is selected.
@@ -209,10 +209,6 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 
 ### 3.0.2 (2025-12-01)
 * (@klein0r) Check for required libgpiod-dev package version
-
-### 3.0.1 (2025-11-28)
-* (@klein0r) Updated logo, workflows and documentation
-* (@klein0r) admin 7.6.17 and js-controller 6.0.11 (or later) are required
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

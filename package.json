@@ -25,7 +25,7 @@
     "node-dht-sensor": "^0.5.6"
   },
   "engines": {
-    "node": ">=22.19.0"
+    "node": ">=22.22.2"
   },
   "dependencies": {
     "@garfonso/opengpio": "^2.1.3",

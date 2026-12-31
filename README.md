@@ -164,6 +164,7 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 
 - (Garfonso/Claude) **NEW**: The role of an input can be selected in the GPIO table, e.g. door or window contact, motion or presence detector, water leak sensor or smoke/fire detector. Smart home apps and visualizations can then show the input as such a device.
 - (Garfonso/Claude) **CHANGED**: Inputs have the role `sensor` instead of `indicator`, if no other role is selected.

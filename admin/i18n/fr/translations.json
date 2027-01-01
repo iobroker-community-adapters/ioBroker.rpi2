@@ -24,7 +24,7 @@
     "GPIOs": "GPIO",
     "GPIOConfigExplanation": "Ajoutez des configurations GPIO ici. Appuyez sur +, sélectionnez si entrée ou sortie et ainsi de suite. Les numéros de port concernent le canal Broadcom SOC et non les broches physiques. Pour les entrées, entrez un temps anti-rebond en millisecondes dans la colonne Anti-rebond / Sondage. Pour les capteurs de température DHT11/22, la valeur dans cette colonne sera l'intervalle d'interrogation.",
     "GPIO Number": "Numéro GPIO",
-    "Type": "Type",
+    "Type": "Taper",
     "in": "Saisir",
     "out": "Sortir",
     "outhigh": "Sortie, valeur initiale 1",

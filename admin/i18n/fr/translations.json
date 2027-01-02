@@ -8,7 +8,7 @@
     "Temperature": "Température",
     "Disk temperature": "Température du disque",
     "diskTemperatureHelp": "Nécessite smartmontools et une règle sudo pour smartctl, voir le README.",
-    "Uptime": "Disponibilité",
+    "Uptime": "Durée de fonctionnement",
     "WLAN": "WLAN",
     "cpuHelp": "Fréquence du processeur, charge moyenne (1, 5 et 15 minutes) et régulateur de fréquence (governor)",
     "raspberryHelp": "Tension du cœur, répartition de la mémoire entre CPU et GPU, sous-tension et bridage du processeur. Nécessite vcgencmd.",

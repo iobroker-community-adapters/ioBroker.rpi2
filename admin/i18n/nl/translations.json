@@ -8,7 +8,7 @@
     "Temperature": "Temperatuur",
     "Disk temperature": "Schijftemperatuur",
     "diskTemperatureHelp": "Vereist smartmontools en een sudo-regel voor smartctl, zie README.",
-    "Uptime": "Beschikbaarheid",
+    "Uptime": "Bedrijfstijd",
     "WLAN": "WLAN",
     "cpuHelp": "CPU-frequentie, gemiddelde belasting (1, 5 en 15 minuten) en frequentieregelaar (governor)",
     "raspberryHelp": "Kernspanning, geheugenverdeling tussen CPU en GPU, onderspanning en CPU-throttling. Vereist vcgencmd.",

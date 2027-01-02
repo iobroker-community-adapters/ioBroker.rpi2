@@ -8,7 +8,7 @@
     "Temperature": "温度",
     "Disk temperature": "磁盘温度",
     "diskTemperatureHelp": "需要 smartmontools 以及用于 smartctl 的 sudo 规则，请参阅 README。",
-    "Uptime": "Uptime",
+    "Uptime": "运行时间",
     "WLAN": "WLAN",
     "cpuHelp": "CPU 频率、平均负载（1、5 和 15 分钟）和调频策略 (governor)",
     "raspberryHelp": "核心电压、CPU 与 GPU 的内存分配、欠压和 CPU 降频。需要 vcgencmd。",

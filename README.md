@@ -37,9 +37,9 @@ You can check the installed version with `dpkg -s libgpiod-dev | grep Version`.
 
 After installation you can configure the monitor settings in the instance settings.
 
-After start of `iobroker.rpi`, all selected modules generates
-an object tree in ioBroker within rpi.<instance>.<modulename>
-e.g. `rpi.0.cpu`
+After start of `iobroker.rpi2`, all selected modules generate
+an object tree in ioBroker within `rpi2.<instance>.<modulename>`,
+e.g. `rpi2.0.cpu`
 
 The adapter needs some os dependencies. Usually js-controller should take care of this, but if you have problems,
 please install the following packages manually:
@@ -90,7 +90,7 @@ All what you need to do is to configure in the settings the GPIOs options (addit
 ![GPIOs](img/pi3_gpio.png)
 
 After some ports are enabled following states appear in the object tree:
-- rpi.0.gpio.PORT.state
+- `rpi2.0.gpio.PORT.state`
 
 The numeration of ports is BCM (BroadComm pins on chip). You can get the enumeration with ```gpio readall```.
 For instance PI2:
@@ -163,6 +163,11 @@ Without the kernel driver, the adapter falls back to node-dht-sensor. This works
 	PLACEHOLDER for the next version:
 	### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+
+- (@Apollon77) Revised all texts and the translations
+
 ### 5.2.0 (2026-12-31)
 
 - (Garfonso/Claude) **NEW**: The role of an input can be selected in the GPIO table, e.g. door or window contact, motion or presence detector, water leak sensor or smoke/fire detector. Smart home apps and visualizations can then show the input as such a device.

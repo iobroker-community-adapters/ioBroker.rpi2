@@ -50,7 +50,7 @@
     "roleFlood": "Sensore di allagamento",
     "roleFire": "Rilevatore di fumo/incendio",
     "roleCo": "Rilevatore di monossido di carbonio",
-    "roleSecure": "Impianto d'allarme attivato",
+    "roleSecure": "Impianto d'allarme scattato",
     "rolePower": "Mancanza di corrente",
     "roleLight": "Lampada accesa",
     "roleLock": "Serratura sbloccata",

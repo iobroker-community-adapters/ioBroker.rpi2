@@ -50,7 +50,7 @@
     "roleFlood": "Detector de fugas de agua",
     "roleFire": "Detector de humo/incendio",
     "roleCo": "Detector de monóxido de carbono",
-    "roleSecure": "Sistema de alarma activado",
+    "roleSecure": "Sistema de alarma disparado",
     "rolePower": "Corte de corriente",
     "roleLight": "Lámpara encendida",
     "roleLock": "Cerradura desbloqueada",

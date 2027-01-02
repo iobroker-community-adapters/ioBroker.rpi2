@@ -50,7 +50,7 @@
     "roleFlood": "Waterlekmelder",
     "roleFire": "Rook-/brandmelder",
     "roleCo": "Koolmonoxidemelder",
-    "roleSecure": "Alarmsysteem geactiveerd",
+    "roleSecure": "Alarmsysteem afgegaan",
     "rolePower": "Stroomuitval",
     "roleLight": "Lamp is aan",
     "roleLock": "Slot is ontgrendeld",

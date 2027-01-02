@@ -8,7 +8,7 @@
     "Temperature": "Температура",
     "Disk temperature": "Температура диска",
     "diskTemperatureHelp": "Потрібні smartmontools і правило sudo для smartctl, див. README.",
-    "Uptime": "Час безвідмовної роботи",
+    "Uptime": "Час роботи",
     "WLAN": "WLAN",
     "cpuHelp": "Частота процесора, середнє навантаження (1, 5 і 15 хвилин) та регулятор частоти (governor)",
     "raspberryHelp": "Напруга ядра, розподіл пам'яті між CPU і GPU, знижена напруга та тротлінг процесора. Потрібен vcgencmd.",

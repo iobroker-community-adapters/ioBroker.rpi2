@@ -5,13 +5,13 @@
     "news": {
       "5.2.0": {
         "en": "**NEW**: The role of an input can be selected in the GPIO table, e.g. door or window contact, motion or presence detector, water leak sensor or smoke/fire detector. Smart home apps and visualizations can then show the input as such a device.\n**CHANGED**: Inputs have the role `sensor` instead of `indicator`, if no other role is selected.\n**ENHANCED**: The states have units (°C, %, MB, MHz, V, rpm, B, s).\nAdapter requires node.js >= 22.22.2 now.",
-        "de": "**NEU**: Die Rolle eines Eingangs lässt sich in der GPIO-Tabelle wählen, z. B. Tür- oder Fensterkontakt, Bewegungs- oder Präsenzmelder, Wassermelder oder Rauch-/Brandmelder. Smart-Home-Apps und Visualisierungen können den Eingang dann als solches Gerät anzeigen.\n**GEÄNDERT**: Eingänge haben die Rolle `sensor` statt `indicator`, wenn keine andere Rolle gewählt ist.\n**VERBESSERT**: Die States haben Einheiten (°C, %, MB, MHz, V, rpm, B, s).\nDer Adapter benötigt jetzt Node.js >= 22.22.2.",
+        "de": "**NEU**: Die Rolle eines Eingangs lässt sich in der GPIO-Tabelle wählen, z. B. Tür- oder Fensterkontakt, Bewegungs- oder Präsenzmelder, Wassermelder oder Rauch-/Brandmelder. Smart-Home-Apps und Visualisierungen können den Eingang dann als solches Gerät anzeigen.\n**GEÄNDERT**: Eingänge haben die Rolle `sensor` statt `indicator`, wenn keine andere Rolle gewählt ist.\n**VERBESSERT**: Die Zustände haben Einheiten (°C, %, MB, MHz, V, rpm, B, s).\nDer Adapter benötigt jetzt Node.js >= 22.22.2.",
         "ru": "**НОВОЕ**: Роль входа можно выбрать в таблице GPIO, например датчик двери или окна, датчик движения или присутствия, датчик протечки или датчик дыма/пожара. Приложения умного дома и визуализации смогут показывать вход как такое устройство.\n**ИЗМЕНЕНО**: Входы получают роль `sensor` вместо `indicator`, если не выбрана другая роль.\n**УЛУЧШЕНО**: У состояний есть единицы измерения (°C, %, MB, MHz, V, rpm, B, s).\nАдаптеру теперь требуется Node.js >= 22.22.2.",
-        "pt": "**NOVO**: A função de uma entrada pode ser escolhida na tabela GPIO, por exemplo contacto de porta ou janela, detetor de movimento ou presença, sensor de fuga de água ou detetor de fumo/incêndio. Aplicações de casa inteligente e visualizações podem então mostrar a entrada como esse dispositivo.\n**ALTERADO**: As entradas têm a função `sensor` em vez de `indicator`, se nenhuma outra for escolhida.\n**MELHORADO**: Os estados têm unidades (°C, %, MB, MHz, V, rpm, B, s).\nO adaptador requer agora Node.js >= 22.22.2.",
-        "nl": "**NIEUW**: De rol van een ingang kan in de GPIO-tabel worden gekozen, bijv. deur- of raamcontact, bewegings- of aanwezigheidsmelder, watermelder of rook-/brandmelder. Smart-home-apps en visualisaties kunnen de ingang dan als zo'n apparaat tonen.\n**GEWIJZIGD**: Ingangen hebben de rol `sensor` in plaats van `indicator`, als geen andere rol is gekozen.\n**VERBETERD**: De states hebben eenheden (°C, %, MB, MHz, V, rpm, B, s).\nDe adapter vereist nu Node.js >= 22.22.2.",
+        "pt": "**NOVO**: O papel de uma entrada pode ser escolhido na tabela GPIO, por exemplo contato de porta ou janela, detector de movimento ou presença, sensor de vazamento de água ou detector de fumaça/incêndio. Aplicativos de casa inteligente e visualizações podem então mostrar a entrada como esse dispositivo.\n**ALTERADO**: As entradas têm o papel `sensor` em vez de `indicator`, se nenhum outro for escolhido.\n**MELHORADO**: Os estados têm unidades (°C, %, MB, MHz, V, rpm, B, s).\nO adaptador agora requer Node.js >= 22.22.2.",
+        "nl": "**NIEUW**: De rol van een ingang kan in de GPIO-tabel worden gekozen, bijv. deur- of raamcontact, bewegings- of aanwezigheidsmelder, watermelder of rook-/brandmelder. Smart-home-apps en visualisaties kunnen de ingang dan als zo'n apparaat tonen.\n**GEWIJZIGD**: Ingangen hebben de rol `sensor` in plaats van `indicator`, als geen andere rol is gekozen.\n**VERBETERD**: De toestanden hebben eenheden (°C, %, MB, MHz, V, rpm, B, s).\nDe adapter vereist nu Node.js >= 22.22.2.",
         "fr": "**NOUVEAU** : Le rôle d'une entrée peut être choisi dans le tableau GPIO, par exemple contact de porte ou de fenêtre, détecteur de mouvement ou de présence, détecteur de fuite d'eau ou détecteur de fumée/incendie. Les applications domotiques et les visualisations peuvent alors afficher l'entrée comme un tel appareil.\n**MODIFIÉ** : Les entrées ont le rôle `sensor` au lieu de `indicator`, si aucun autre rôle n'est choisi.\n**AMÉLIORÉ** : Les états ont des unités (°C, %, MB, MHz, V, rpm, B, s).\nL'adaptateur nécessite désormais Node.js >= 22.22.2.",
         "it": "**NUOVO**: Il ruolo di un ingresso si può scegliere nella tabella GPIO, ad esempio contatto porta o finestra, rilevatore di movimento o presenza, sensore di allagamento o rilevatore di fumo/incendio. Le app di domotica e le visualizzazioni possono così mostrare l'ingresso come tale dispositivo.\n**MODIFICATO**: Gli ingressi hanno il ruolo `sensor` invece di `indicator`, se non è scelto un altro ruolo.\n**MIGLIORATO**: Gli stati hanno unità di misura (°C, %, MB, MHz, V, rpm, B, s).\nL'adattatore richiede ora Node.js >= 22.22.2.",
-        "es": "**NUEVO**: La función de una entrada se puede elegir en la tabla GPIO, por ejemplo contacto de puerta o ventana, detector de movimiento o presencia, sensor de fugas de agua o detector de humo/incendio. Las aplicaciones de hogar inteligente y las visualizaciones pueden mostrar entonces la entrada como ese dispositivo.\n**CAMBIADO**: Las entradas tienen la función `sensor` en lugar de `indicator`, si no se elige otra.\n**MEJORADO**: Los estados tienen unidades (°C, %, MB, MHz, V, rpm, B, s).\nEl adaptador requiere ahora Node.js >= 22.22.2.",
+        "es": "**NUEVO**: El rol de una entrada se puede elegir en la tabla GPIO, por ejemplo contacto de puerta o ventana, detector de movimiento o presencia, sensor de fugas de agua o detector de humo/incendio. Las aplicaciones de hogar inteligente y las visualizaciones pueden mostrar entonces la entrada como ese dispositivo.\n**CAMBIADO**: Las entradas tienen el rol `sensor` en lugar de `indicator`, si no se elige otro.\n**MEJORADO**: Los estados tienen unidades (°C, %, MB, MHz, V, rpm, B, s).\nEl adaptador requiere ahora Node.js >= 22.22.2.",
         "pl": "**NOWOŚĆ**: Rolę wejścia można wybrać w tabeli GPIO, np. kontaktron drzwi lub okna, czujnik ruchu lub obecności, czujnik zalania albo czujnik dymu/pożaru. Aplikacje inteligentnego domu i wizualizacje mogą wtedy pokazać wejście jako takie urządzenie.\n**ZMIENIONO**: Wejścia mają rolę `sensor` zamiast `indicator`, jeśli nie wybrano innej roli.\n**ULEPSZONO**: Stany mają jednostki (°C, %, MB, MHz, V, rpm, B, s).\nAdapter wymaga teraz Node.js >= 22.22.2.",
         "uk": "**НОВЕ**: Роль входу можна вибрати в таблиці GPIO, наприклад датчик дверей або вікна, датчик руху чи присутності, датчик протікання або датчик диму/пожежі. Застосунки розумного дому та візуалізації зможуть показувати вхід як такий пристрій.\n**ЗМІНЕНО**: Входи мають роль `sensor` замість `indicator`, якщо не вибрано іншу роль.\n**ПОКРАЩЕНО**: Стани мають одиниці виміру (°C, %, MB, MHz, V, rpm, B, s).\nАдаптеру тепер потрібен Node.js >= 22.22.2.",
         "zh-cn": "**新增**：可在 GPIO 表中选择输入的角色，例如门磁或窗磁、移动或存在传感器、漏水传感器或烟雾/火灾探测器。智能家居应用和可视化界面可据此将该输入显示为相应设备。\n**变更**：如未选择其他角色，输入的角色为 `sensor` 而不是 `indicator`。\n**改进**：状态带有单位（°C、%、MB、MHz、V、rpm、B、s）。\n适配器现在需要 Node.js >= 22.22.2。"
@@ -109,17 +109,17 @@
       "zh-cn": "RPI 监视器和 GPIO"
     },
     "desc": {
-      "en": "Monitor data from a Raspberry PI and interact with GPIOs.",
-      "de": "Überwachen Sie Daten von einem Raspberry PI und interagieren Sie mit GPIOs.",
-      "ru": "Отслеживайте данные Raspberry PI и взаимодействуйте с GPIO.",
-      "pt": "Monitore dados de um Raspberry PI e interaja com GPIOs.",
-      "nl": "Bewaak gegevens van een Raspberry PI en communiceer met GPIO's.",
-      "fr": "Surveillez les données d'un Raspberry PI et interagissez avec les GPIO.",
-      "it": "Monitora i dati da un Raspberry PI e interagisci con i GPIO.",
-      "es": "Supervise los datos de una Raspberry PI e interactúe con GPIO.",
-      "pl": "Monitoruj dane z Raspberry PI i korzystaj z GPIO.",
-      "uk": "Відстежуйте дані з Raspberry PI та взаємодійте з GPIO.",
-      "zh-cn": "监控来自 Raspberry PI 的数据并与 GPIO 交互。"
+      "en": "Monitors a Raspberry Pi and reads and controls its GPIOs.",
+      "de": "Überwacht einen Raspberry Pi und liest und steuert seine GPIOs.",
+      "ru": "Отслеживает Raspberry Pi, считывает его GPIO и управляет ими.",
+      "pt": "Monitora um Raspberry Pi e lê e controla seus GPIOs.",
+      "nl": "Bewaakt een Raspberry Pi en leest en stuurt zijn GPIO's aan.",
+      "fr": "Surveille un Raspberry Pi, lit et commande ses GPIO.",
+      "it": "Monitora un Raspberry Pi e legge e comanda i suoi GPIO.",
+      "es": "Supervisa una Raspberry Pi y lee y controla sus GPIO.",
+      "pl": "Monitoruje Raspberry Pi, odczytuje jego GPIO i nimi steruje.",
+      "uk": "Відстежує Raspberry Pi, зчитує його GPIO та керує ними.",
+      "zh-cn": "监控 Raspberry Pi，并读取和控制其 GPIO。"
     },
     "authors": [
       "Christian Baumgartner",
